@@ -1,0 +1,24 @@
+import React, { useState } from 'react';
+import './{{pascalCase name}}.css';
+
+interface {{pascalCase name}}Props {
+  title?: string;
+  initialCount?: number;
+}
+
+const {{pascalCase name}}: React.FC<{{pascalCase name}}Props> = ({ title = 'Counter', initialCount = 0 }) => {
+  const [count, setCount] = useState(initialCount);
+
+  return (
+    <div className='{{pascalCase name}}'>
+      <div className='container'>
+        <h2>{title}</h2>
+      <p>Current value: {count}</p>
+      <button onClick={() => setCount(count + 1)}>Increment</button>
+      </div>
+      
+    </div>
+  );
+};
+
+export default {{pascalCase name}};
